@@ -2546,7 +2546,7 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                         + "<center>"
                                         + "<font color='000000'  face='Tahoma'>RSI AROFAH</font><br>"
                                         + "<font color='000000'  face='Tahoma'>Jl. Gajah Mada No.1, Randu Bango, Randubango, Kec. Mojosari, Kabupaten Mojokerto, Jawa Timur<br/>"
-                                        + "Telp. (0342) 801662, E-mail : rsmutiarahati@gmail.com</font>"
+                                        + "Telp. (0342) 801662, E-mail : rsiarofah@gmail.com</font>"
                                         + "</center>"
                                         + "</td>"
                                         + "<td  width='30%' align='right' >"
@@ -2790,7 +2790,7 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                         + "<center>"
                                         + "<font color='000000'  face='Tahoma'>RSI AROFAH</font><br>"
                                         + "<font color='000000'  face='Tahoma'>Jl. Gajah Mada No.1, Randu Bango, Randubango, Kec. Mojosari, Kabupaten Mojokerto, Jawa Timur<br/>"
-                                        + "Telp. (0342) 801662, E-mail : rsmutiarahati@gmail.com</font>"
+                                        + "Telp. (0342) 801662, E-mail : rsiarofah@gmail.com</font>"
                                         + "</center>"
                                         + "</td>"
                                         + "<td  width='30%' align='right' >"
@@ -3117,7 +3117,7 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                         + "<center>"
                                         + "<font color='000000'  face='Tahoma'>RSI AROFAH</font><br>"
                                         + "<font color='000000'  face='Tahoma'>Jl. Gajah Mada No.1, Randu Bango, Randubango, Kec. Mojosari, Kabupaten Mojokerto, Jawa Timur<br/>"
-                                        + "Telp. (0342) 801662, E-mail : rsmutiarahati@gmail.com</font>"
+                                        + "Telp. (0342) 801662, E-mail : rsiarofah@gmail.com</font>"
                                         + "</center>"
                                         + "</td>"
                                         + "<td  width='30%' align='right' >"
@@ -3461,7 +3461,7 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                         + "<center>"
                                         + "<font color='000000'  face='Tahoma'>RSI AROFAH</font><br>"
                                         + "<font color='000000'  face='Tahoma'>Jl. Gajah Mada No.1, Randu Bango, Randubango, Kec. Mojosari, Kabupaten Mojokerto, Jawa Timur<br/>"
-                                        + "Telp. (0342) 801662, E-mail : rsmutiarahati@gmail.com</font>"
+                                        + "Telp. (0342) 801662, E-mail : rsiarofah@gmail.com</font>"
                                         + "</center>"
                                         + "</td>"
                                         + "<td  width='30%' align='right' >"
@@ -3732,7 +3732,7 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                         + "<center>"
                                         + "<font color='000000'  face='Tahoma'>RSI AROFAH</font><br>"
                                         + "<font color='000000'  face='Tahoma'>Jl. Gajah Mada No.1, Randu Bango, Randubango, Kec. Mojosari, Kabupaten Mojokerto, Jawa Timur<br/>"
-                                        + "Telp. (0342) 801662, E-mail : rsmutiarahati@gmail.com</font>"
+                                        + "Telp. (0342) 801662, E-mail : rsiarofah@gmail.com</font>"
                                         + "</center>"
                                         + "</td>"
                                         + "<td  width='30%' align='right' >"
@@ -4033,7 +4033,7 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                         + "<center>"
                                         + "<font color='000000'  face='Tahoma'>RSI AROFAH</font><br>"
                                         + "<font color='000000'  face='Tahoma'>Jl. Gajah Mada No.1, Randu Bango, Randubango, Kec. Mojosari, Kabupaten Mojokerto, Jawa Timur<br/>"
-                                        + "Telp. (0342) 801662, E-mail : rsmutiarahati@gmail.com</font>"
+                                        + "Telp. (0342) 801662, E-mail : rsiarofah@gmail.com</font>"
                                         + "</center>"
                                         + "</td>"
                                         + "<td  width='30%' align='right' >"
@@ -6766,7 +6766,7 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                 + "<td align='center'>"
                                 + "<font size='4' face='Tahoma'><b>RSI AROFAH</b></font><br>"
                                 + "<font size='2' face='Tahoma'>Jl. Raya Kemantren Wetan No.49, Mojokerto<br>"
-                                + "Telp. (0342) 801662 | Email: rsmutiarahati@gmail.com</font>"
+                                + "Telp. (0342) 801662 | Email: rsiarofah@gmail.com</font>"
                                 + "</td>"
                                 + "<td align='right'>&nbsp;</td>"
                                 + "</tr>"
@@ -6940,7 +6940,7 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                     + "<td align='center' width='60%'>"
                                     + "<font size='4' face='Tahoma'><b>RSI AROFAH</b></font><br>"
                                     + "<font size='2' face='Tahoma'>Jl. Raya Kemantren Wetan No.49, Mojokerto<br>"
-                                    + "Telp. (0342) 801662 | Email: rsmutiarahati@gmail.com</font>"
+                                    + "Telp. (0342) 801662 | Email: rsiarofah@gmail.com</font>"
                                     + "</td>"
                                     + "<td align='right' width='20%'>&nbsp;</td>"
                                     + "</tr>"
@@ -7029,7 +7029,7 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                     + "<td align='center'>"
                                     + "<font size='4' face='Tahoma'><b>RSI AROFAH</b></font><br>"
                                     + "<font size='2' face='Tahoma'>Jl. Raya Kemantren Wetan No.49, Mojokerto<br>"
-                                    + "Telp. (0342) 801662 | Email: rsmutiarahati@gmail.com</font>"
+                                    + "Telp. (0342) 801662 | Email: rsiarofah@gmail.com</font>"
                                     + "</td>"
                                     + "<td align='right'>&nbsp;</td>"
                                     + "</tr>"
@@ -10019,7 +10019,7 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                 .append("<p>RSI AROFAH<br>")
                                 .append("Jl. Raya Kemanten Wetan No. 49, Kab. Mojokerto, Jawa Timur<br>")
                                 .append("(0321) 363442<br>")
-                                .append("E-mail: rsmutiarahati@gmail.com</p></div>");
+                                .append("E-mail: rsiarofah@gmail.com</p></div>");
 
                         htmlContent.append("<h2 style='text-align: center;'>KONSULTASI MEDIK</h2>");
 
@@ -16811,7 +16811,7 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                 + "<center>"
                                 + "<font color='000000'  face='Tahoma'>RSI AROFAH</font><br>"
                                 + "<font color='000000'  face='Tahoma'>Jl. Gajah Mada No.1, Randu Bango, Randubango, Kec. Mojosari, Kabupaten Mojokerto, Jawa Timur<br/>"
-                                + "Telp. (0342) 801662, E-mail : rsmutiarahati@gmail.com</font>"
+                                + "Telp. (0342) 801662, E-mail : rsiarofah@gmail.com</font>"
                                 + "</center>"
                                 + "</td>"
                                 + "<td  width='30%' align='right' >"
