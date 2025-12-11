@@ -10017,8 +10017,8 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                 .append("<td>")
                                 .append("<div style='text-align: center; border-bottom: 1px solid #000; padding-bottom: 10px; margin-bottom: 20px;'>")
                                 .append("<p>RSI AROFAH<br>")
-                                .append("Jl. Raya Kemanten Wetan No. 49, Kab. Mojokerto, Jawa Timur<br>")
-                                .append("(0321) 363442<br>")
+                                .append("Jl. Gajah Mada No.1, Randu Bango, Randubango, Kec. Mojosari, Kabupaten Mojokerto, Jawa Timur 61382<br>")
+                                .append("(0321) 596900<br>")
                                 .append("E-mail: rsiarofah@gmail.com</p></div>");
 
                         htmlContent.append("<h2 style='text-align: center;'>KONSULTASI MEDIK</h2>");
