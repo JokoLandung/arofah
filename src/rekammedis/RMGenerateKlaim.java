@@ -34,9 +34,11 @@ import java.nio.file.Paths;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
+import java.text.NumberFormat;
 import java.text.SimpleDateFormat;
 import java.util.Base64;
 import java.util.Date;
+import java.util.Locale;
 import javax.swing.JOptionPane;
 import javax.swing.event.HyperlinkEvent;
 import javax.swing.text.Document;
@@ -6876,6 +6878,9 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                     + "</tr>");
                         } while (rs2.next());
 
+                        NumberFormat nf = NumberFormat.getInstance(new Locale("id", "ID"));
+                        String totalFormat = nf.format(total);
+
                         htmlContent.append(
                                 "<tr class='isi12' padding='0'>"
                                 + "<td padding='0' width='18%'><font color='111111' face='Tahoma'><b>TOTAL BIAYA</b></td>"
@@ -6884,9 +6889,11 @@ private void BtnPasienKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event
                                 + "<td padding='0' width='10%' align='right'><font color='111111' face='Tahoma'></td>"
                                 + "<td padding='0' width='5%' align='right'><font color='111111' face='Tahoma'></td>"
                                 + "<td padding='0' width='10%' align='right'><font color='111111' face='Tahoma'></td>"
-                                + "<td padding='0' width='15%' align='right'><font color='111111' face='Tahoma'><b>Rp. " + total + "</b></td>"
+                                + "<td padding='0' width='15%' align='right'><font color='111111' face='Tahoma'><b>Rp. " + totalFormat + "</b></td>"
                                 + "</tr>"
-                                + "</table></fieldset>");
+                                + "</table></fieldset>"
+                        );
+
                     } else {
                         htmlContent.append("<p class='pagebreak'><font color='333333' face='Times New Roman'><b>Data Billing masih kosong / belum di closing!</b></p>");
                     }
